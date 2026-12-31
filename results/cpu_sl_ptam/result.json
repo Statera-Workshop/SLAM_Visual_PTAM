@@ -1,0 +1,35 @@
+{
+  "model": "cpu_sl_ptam",
+  "group": "SLAM",
+  "stage": "S-run",
+  "metric": "trajectory_skill",
+  "value": 0.9956420963778053,
+  "baseline": 0.0,
+  "criteria": {
+    "metric_min": 0.9
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-31 17:15:20",
+  "extra": {
+    "ate_m": 0.0036937010930537593,
+    "ate_reference_m": 0.8475866869202568,
+    "reference": "still",
+    "path_points": 200,
+    "seconds_per_run": 17.5,
+    "light_reimplementation": true,
+    "data": "simulated",
+    "seed": 777,
+    "keyframes": 13,
+    "points": 664,
+    "frames_with_few_matches": 0,
+    "start_frame": 39,
+    "peak_vram_gb": 0.0,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.01,
+  "end": "2026-12-31 17:15:55"
+}
